@@ -1,4 +1,4 @@
-# Instagram Downloader (Browser Extension)
+# Instagram Video Downloader (Browser Extension)
 
 > Download Instagram Reels, posts, Stories, carousels, and captions in one browser workflow.
 
@@ -12,7 +12,7 @@ Instagram Downloader is a browser extension built for users who want a cleaner w
 
 ## Links
 
-- :rocket: Get it here: [Instagram Downloader](https://serp.ly/instagram-downloader)
+- :rocket: Get it here: [Instagram Downloader](https://serp.ly/instagram-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/instagram-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/instagram-downloader/issues)
@@ -126,7 +126,7 @@ The extension only works on content you can already access in your active Instag
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/instagram-downloader](https://serp.ly/instagram-downloader)
+Start here: [https://serp.ly/instagram-downloader?via=github](https://serp.ly/instagram-downloader?via=github)
 
 ## Installation Instructions
 
